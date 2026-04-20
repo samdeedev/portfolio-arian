@@ -251,21 +251,82 @@ export default function App() {
               index={0}
               title="SP Luxury Abuja – Fashion Campaign"
               description="High-conversion visual storytelling for a luxury fashion audience."
+              link="https://www.instagram.com/reel/DUk_NaWiE_b/?igsh=ZmtodWZlemNxc3ly"
             />
             <ProjectCard
               index={1}
               title="Wacky Pixels – Brand Campaign"
               description="Creative campaign execution combining storytelling and production precision."
+              link="https://www.instagram.com/reel/DWlcgSrCEV7/?igsh=MTFkdDRtc21vcGMxaQ=="
             />
             <ProjectCard
               index={2}
               title="Steona – Fashion Campaign"
               description="Stylised content direction focused on brand identity and audience appeal."
+              link="https://www.instagram.com/reel/DU0nOWeCDTD/?igsh=MWI2djJvNm93cXk3eQ=="
             />
             <ProjectCard
               index={3}
               title="Papiees Meatro – Promotional Campaign"
               description="Sales-driven content aligned with product visibility and customer engagement."
+              link="https://vt.tiktok.com/ZSHsQ1VtJ/"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Brands & Organizations */}
+      <section className="px-6 py-32 relative overflow-hidden">
+        {/* Tech elements */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-0 left-0 w-80 h-80 bg-orange-500 rounded-full blur-[150px]"></div>
+          <div className="absolute bottom-0 right-0 w-80 h-80 bg-orange-600 rounded-full blur-[150px]"></div>
+        </div>
+        
+        <div className="max-w-6xl mx-auto relative z-10">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            viewport={{ once: true }}
+            className="mb-16"
+          >
+            <span className="text-orange-400 text-xs uppercase tracking-[0.3em] font-light flex items-center gap-2">
+              <span className="w-2 h-2 bg-orange-400 rounded-full animate-pulse"></span>
+              Brands & Organizations
+            </span>
+            <h2 className="text-5xl md:text-6xl mt-6 mb-6 font-light tracking-tight bg-gradient-to-r from-white via-orange-200 to-white bg-clip-text text-transparent">
+              Organizations I've Worked With
+            </h2>
+            <p className="text-white/60 text-lg font-light">
+              Strategic content management for leading brands and organizations across multiple sectors.
+            </p>
+          </motion.div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <ProjectCard
+              index={0}
+              title="HumanSquad, Canada"
+              description="Travooly & Schooliply - Multi-platform content strategy and execution."
+              link="https://www.instagram.com/humansquadca?igsh=Y2pkdXp5dW1zMXRj"
+            />
+            <ProjectCard
+              index={1}
+              title="Xiaomi Nigeria"
+              description="Tech product marketing and audience engagement campaigns."
+              link="https://www.instagram.com/xiaomi.nigeria?igsh=MW1qank3bzBlYW45OA=="
+            />
+            <ProjectCard
+              index={2}
+              title="Wacky Pixels"
+              description="Creative studio brand management and campaign production."
+              link="https://www.instagram.com/wackypixels?igsh=azlzMW0yajUxcmN6"
+            />
+            <ProjectCard
+              index={3}
+              title="Papiees Meatro"
+              description="Food & beverage brand with focus on revenue-driven content systems."
+              link="https://www.instagram.com/papiees_meatro?igsh=MWxrbWw5MWJuMWV0eQ=="
             />
           </div>
         </div>
